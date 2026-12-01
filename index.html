@@ -7,17 +7,11 @@
         <meta name="description" content="Visit Central Church in Derry, NH. Sunday worship at 10 AM, Bible study, prayer and fellowship.">
         <title>Central Church | Derry, NH</title>
         <link rel="stylesheet" href="assets/site.css">
+        <link rel="stylesheet" href="assets/home.css">
+        <script src="assets/home-handwriting.js"></script>
     </head>
-    <body class="standard" id="home">
+    <body class="standard editorial-home" id="home">
         <a class="skip-link" href="#main">Skip to content</a>
-        <div class="announcement-bar">
-            <div class="container">
-                <span>
-                    A CHRIST-CENTERED CHURCH IN DERRY, NH
-                </span>
-                <a href="tel:+16034344411">(603) 434-4411</a>
-            </div>
-        </div>
         <header class="site-header">
             <div class="container">
                 <a class="brand" href="#home">
@@ -35,89 +29,94 @@
                         <small>Derry, New Hampshire</small>
                     </span>
                 </a>
-                <nav class="site-nav" aria-label="Main navigation">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#gather">Gatherings</a>
-                    <a href="https://www.youtube.com/@centralcongregationalchurc4168/streams">Sermons</a>
-                    <a href="https://centralchurchderry.org/our-ministries/">Ministries</a>
-                    <a href="#visit">Visit</a>
+                <nav class="site-nav evergreen-nav" aria-label="Main navigation">
+                    <a href="about/index.html">About</a>
+                    <a href="events/index.html">Events</a>
+                    <a href="watch/index.html">Sermons</a>
+                    <a href="ministries/index.html">Ministries</a>
+                    <a href="visit/index.html">Visit</a>
+                    <a href="contact/index.html">Contact</a>
                     <a class="button" href="https://www.givesendgo.com/kingdom-building-in-derry-nh">Give</a>
                 </nav>
             </div>
         </header>
-        <main id="main">
-            <section class="hero">
-                <div class="container">
-                    <div>
-                        <p class="eyebrow">Serving Derry since 1837</p>
-                        <h1>A place to<br>worship.<br><em>A place to belong.</em></h1>
-                        <p>Join a Christ-centered church family in the heart of Derry, New Hampshire. Together, we worship God, study His Word and share the hope of Jesus Christ.</p>
+        <main id="main" tabindex="-1">
+            <section class="home-lead" aria-labelledby="home-title">
+                <div class="home-lead-grid">
+                    <div class="home-lead-copy">
+                        <svg class="home-welcome" viewBox="0 0 233 67" aria-hidden="true" focusable="false">
+                            <path pathLength="1" d="M3 35 C8 17 23 11 29 18 C33 23 24 46 30 52 C34 55 43 35 50 23 C46 39 42 52 48 54 C55 55 71 16 75 9 C79 2 84 5 81 12 C75 30 66 55 72 56 C76 57 83 49 88 45"/>
+                            <path pathLength="1" d="M87 46 C93 46 103 38 98 34 C92 29 83 42 86 51 C89 60 100 55 107 47 C116 36 125 12 122 8 C118 4 110 22 108 34 C106 43 104 56 111 56 C115 56 120 51 126 45"/>
+                            <path pathLength="1" d="M126 45 C133 38 139 36 136 32 C132 29 125 34 122 42 C119 49 121 56 127 56 C133 56 140 50 145 44 C146 37 154 31 158 36 C163 41 157 54 150 55 C142 56 141 49 146 41 C150 37 155 39 157 43 C160 47 165 44 169 39"/>
+                            <path pathLength="1" d="M168 40 L163 55 C173 42 181 33 184 36 C187 39 180 49 179 54 C187 43 194 33 198 36 C202 39 192 53 196 55 C200 57 207 50 212 45"/>
+                            <path pathLength="1" d="M208 47 C217 47 225 39 220 35 C214 30 205 42 207 50 C211 60 221 56 230 47"/>
+                        </svg>
+                        <h1 id="home-title">Sunday worship in Derry.</h1>
+                        <p class="home-lead-description">Gather with Central Congregational Church for prayer, worship, and teaching from Scripture.</p>
+                        <div class="home-service">
+                            <strong>Sundays at 10 AM</strong>
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=14+Crescent+Street+Derry+NH+03038">
+                                14 Crescent Street, Derry
+                            </a>
+                        </div>
                         <div class="action-group">
                             <a class="button" href="visit/index.html">Plan your visit</a>
-                            <a class="button button-secondary" href="https://www.youtube.com/@centralcongregationalchurc4168/streams">Watch sermons</a>
+                            <a class="button button-secondary" href="watch/index.html">Watch a service</a>
                         </div>
                     </div>
-                    <figure class="hero-photo">
-                        <img
-                            src="https://centralchurchderry.org/wp-content/uploads/2026/07/image-77.png"
-                            alt="Central Congregational Church in Derry, New Hampshire, photographed in 2026"
-                            width="404"
-                            height="496"
-                            fetchpriority="high"
-                        >
-                        <figcaption>Central Church · Derry, NH</figcaption>
+                    <figure class="home-lead-photo">
+                        <picture>
+                            <source
+                                media="(min-width: 840px)"
+                                srcset="assets/church-exterior-front-afternoon.webp"
+                                width="1808"
+                                height="870"
+                            >
+                            <img
+                                src="https://centralchurchderry.org/wp-content/uploads/2026/07/Group-293-2.png"
+                                alt="Central Congregational Church’s entrance and steeple"
+                                width="634"
+                                height="800"
+                                fetchpriority="high"
+                            >
+                        </picture>
                     </figure>
                 </div>
             </section>
-            <div class="service-bar">
+            <nav class="home-shortcuts" aria-label="Find your next step">
                 <div class="container">
-                    <div class="service-item">
-                        <span class="service-icon">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <circle cx="12" cy="12" r="9"/>
-                                <path d="M12 6v6l4 2"/>
-                            </svg>
-                        </span>
-                        <div>
-                            <small>Worship with us</small>
-                            <strong>Sundays at 10 AM</strong>
-                        </div>
-                    </div>
-                    <div class="service-item">
-                        <span class="service-icon">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/>
-                                <circle cx="12" cy="10" r="2.5"/>
-                            </svg>
-                        </span>
-                        <div>
-                            <small>Find us</small>
-                            <strong>14 Crescent Street, Derry</strong>
-                        </div>
-                    </div>
-                    <div class="service-item">
-                        <span class="service-icon">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <rect x="3" y="5" width="18" height="14" rx="2"/>
-                                <path d="m10 9 5 3-5 3z"/>
-                            </svg>
-                        </span>
-                        <div>
-                            <small>Join us online</small>
-                            <strong><a href="https://www.youtube.com/@centralcongregationalchurc4168/streams">Live &amp; past sermons</a></strong>
-                        </div>
-                    </div>
+                    <a href="visit/index.html">First time here? <span>Know before you go</span></a>
+                    <a href="#gather">Coming this week? <span>See regular gatherings</span></a>
+                    <a href="contact/index.html">Have a question? <span>Contact the church</span></a>
                 </div>
-            </div>
+            </nav>
+            <section class="content-section home-gatherings" id="gather" aria-labelledby="gather-title">
+                <div class="container home-gatherings-grid">
+                    <div>
+                        <h2 id="gather-title">Meet throughout the week.</h2>
+                        <p>Here’s the regular schedule. Check the gatherings page for the schedule and how to confirm a special service.</p>
+                        <a class="button button-secondary" href="events/index.html">See gatherings and events</a>
+                    </div>
+                    <ul class="home-schedule" aria-label="Regular gatherings">
+                        <li><strong>Sunday worship</strong><span>Sunday · 10 AM</span></li>
+                        <li><strong>Bible study</strong><span>Tuesday · 10:30 AM</span></li>
+                        <li><strong>Calling Café</strong><span>Tuesday · 6 PM</span></li>
+                        <li><strong>Prayer meeting</strong><span>Wednesday · 6:30 PM</span></li>
+                        <li><strong>Church breakfast</strong><span>First Saturday · 9:30 AM</span></li>
+                        <li><strong>Agape meal</strong><span>Fourth Sunday · after worship</span></li>
+                    </ul>
+                </div>
+            </section>
             <section class="content-section" id="about">
                 <div class="container about-layout">
                     <div>
-                        <p class="eyebrow">Our purpose &amp; mission</p>
                         <h2>Rooted in Scripture. Growing in faith.</h2>
                         <p>Our purpose is to glorify God and enjoy Him forever. We seek to love God and our neighbors through the Gospel, discipleship and the teaching of Jesus.</p>
                         <p>Central Church has served the Derry community since 1837. Whether you are new to church or returning to worship, you are welcome to join us.</p>
-                        <a class="text-link" href="https://centralchurchderry.org/about-us/">Explore our beliefs →</a> &nbsp; <a class="text-link" href="https://centralchurchderry.org/our-history/">Our history →</a>
+                        <div class="home-inline-links">
+                            <a class="text-link" href="about/index.html">Explore our beliefs</a>
+                            <a class="text-link" href="about/index.html#history">Our history</a>
+                        </div>
                     </div>
                     <div class="about-image">
                         <img
@@ -128,59 +127,14 @@
                     </div>
                 </div>
             </section>
-            <section class="content-section schedule-section" id="gather">
-                <div class="container">
-                    <div class="section-title">
-                        <p class="eyebrow">Life at Central Church</p>
-                        <h2>Worship. Learn. Fellowship.</h2>
-                        <p>There are opportunities throughout the week to grow closer to God and to one another.</p>
-                    </div>
-                    <div class="activity-grid">
-                        <article class="activity">
-                            <p class="activity-time">Sunday · 10:00 AM</p>
-                            <h3>Sunday worship</h3>
-                            <p>Gather for worship, prayer and the teaching of Scripture.</p>
-                        </article>
-                        <article class="activity">
-                            <p class="activity-time">Tuesday · 10:30 AM</p>
-                            <h3>Bible study</h3>
-                            <p>Explore God’s Word and grow in faith together.</p>
-                        </article>
-                        <article class="activity">
-                            <p class="activity-time">Tuesday · 6:00 PM</p>
-                            <h3>Calling Café</h3>
-                            <p>An evening of Christian education and fellowship.</p>
-                        </article>
-                        <article class="activity">
-                            <p class="activity-time">Wednesday · 6:30 PM</p>
-                            <h3>Prayer meeting</h3>
-                            <p>Come together in prayer.</p>
-                        </article>
-                        <article class="activity">
-                            <p class="activity-time">First Saturday · 9:30 AM</p>
-                            <h3>Church breakfast</h3>
-                            <p>Share a meal and spend time together.</p>
-                        </article>
-                        <article class="activity">
-                            <p class="activity-time">Fourth Sunday · after worship</p>
-                            <h3>Agape meal</h3>
-                            <p>Continue Sunday fellowship around the table.</p>
-                        </article>
-                    </div>
-                    <div class="action-group action-group-centered">
-                        <a class="button" href="https://centralchurchderry.org/events/">View church events</a>
-                    </div>
-                </div>
-            </section>
             <section class="content-section" id="visit">
                 <div class="container visit-layout">
                     <div>
-                        <p class="eyebrow">You are welcome here</p>
-                        <h2>Come worship with us.</h2>
+                        <h2>Sunday worship in Derry.</h2>
                         <p>Our regular Sunday service begins at 10 AM. We look forward to meeting you, worshiping together and sharing the good news of Jesus Christ.</p>
                         <div class="action-group">
                             <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=14+Crescent+Street+Derry+NH+03038">Get directions</a>
-                            <a class="button button-secondary" href="mailto:centralchurchderry@gmail.com">Contact the church</a>
+                            <a class="button button-secondary" href="contact/index.html">Contact the church</a>
                         </div>
                     </div>
                     <div class="address-card">
@@ -215,14 +169,14 @@
                     </div>
                     <div>
                         <h3>Explore</h3>
-                        <a href="https://centralchurchderry.org/about-us/">About us</a>
-                        <a href="https://centralchurchderry.org/events/">Events</a>
-                        <a href="https://centralchurchderry.org/gallery/">Gallery</a>
-                        <a href="https://centralchurchderry.org/contact/">Contact</a>
+                        <a href="about/index.html">About us</a>
+                        <a href="events/index.html">Events</a>
+                        <a href="about/index.html#sanctuary">Gallery</a>
+                        <a href="contact/index.html">Contact</a>
                     </div>
                     <div>
                         <h3>Worship &amp; support</h3>
-                        <a href="https://www.youtube.com/@centralcongregationalchurc4168/streams">Watch sermons</a>
+                        <a href="watch/index.html">Watch sermons</a>
                         <a href="https://www.givesendgo.com/kingdom-building-in-derry-nh">Give online</a>
                         <p>Sunday worship · 10 AM</p>
                     </div>
