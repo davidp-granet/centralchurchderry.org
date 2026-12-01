@@ -98,8 +98,7 @@ p {
 }
 
 .site-header {
-    background: var(--header-background);
-    color: var(--text-color);
+    background: var(--header-background, var(--page-background));
     border-bottom: 1px solid var(--border-color);
 }
 
@@ -166,7 +165,7 @@ p {
     border-radius: 4px;
     border: 1px solid transparent;
     background: var(--button-background);
-    color: var(--button-text-color);
+    color: #fff;
     font-size: 0.88rem;
     font-weight: 700;
     text-decoration: none;
@@ -220,15 +219,15 @@ p {
     max-width: 50ch;
 }
 
-.action-group-centered {
-    justify-content: center;
-}
-
 .action-group {
     display: flex;
     gap: 12px;
     flex-wrap: wrap;
     margin-top: 29px;
+}
+
+.action-group-centered {
+    justify-content: center;
 }
 
 .standard .hero {
@@ -258,13 +257,17 @@ p {
     z-index: -1;
 }
 
-.hero-photo img {
+.hero-photo img,
+.about-image img {
     width: 100%;
-    height: clamp(380px, 42vw, 555px);
     object-fit: cover;
+    border-radius: 3px;
+}
+
+.hero-photo img {
+    height: clamp(380px, 42vw, 555px);
     object-position: center 45%;
     background: #d4e9f5;
-    border-radius: 3px;
 }
 
 .hero-photo figcaption {
@@ -297,30 +300,29 @@ p {
 
 .service-bar {
     position: relative;
-    background: var(--service-background);
+    background: var(--service-background, var(--page-background));
     color: var(--service-text-color);
     border-bottom: 1px solid var(--border-color);
 }
 
 .service-bar .container {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
 }
 
-.service-bar .service-item {
+.service-item {
     padding: 25px 24px;
-    border-right: 1px solid var(--service-border-color);
     display: flex;
     align-items: center;
     gap: 16px;
 }
 
-.service-bar .service-item:first-child {
+.service-item:first-child {
     padding-left: 0;
 }
 
-.service-bar .service-item:last-child {
-    border: 0;
+.service-item:not(:last-child) {
+    border-inline-end: 1px solid var(--service-border-color, var(--border-color));
 }
 
 .service-bar small {
@@ -375,11 +377,8 @@ p {
 }
 
 .about-image img {
-    width: 100%;
     height: 305px;
-    object-fit: cover;
-    border-radius: 3px;
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--about-image-border, var(--border-color));
 }
 
 .about-image::after {
@@ -430,7 +429,7 @@ p {
 
 .activity {
     padding: 27px 25px;
-    background: var(--card-background);
+    background: var(--activity-background, var(--card-background, var(--page-background)));
     border: 1px solid var(--border-color);
     border-top: 3px solid var(--gold-accent);
     border-radius: 4px;
@@ -465,7 +464,7 @@ p {
 }
 
 .address-card {
-    background: var(--card-background);
+    background: var(--card-background, var(--page-background));
     border: 1px solid var(--border-color);
     border-left: 4px solid var(--gold-accent);
     padding: 28px;
@@ -484,7 +483,7 @@ p {
 
 .site-footer {
     background: var(--footer-background);
-    color: var(--footer-text-color);
+    color: var(--footer-text-color, #fff);
     padding: 44px 0 22px;
 }
 
@@ -529,156 +528,25 @@ p {
     margin: 0;
 }
 
-/* Each edition supplies the same shared color roles. */
+/* The seasonal stylesheet overrides this palette without changing shared components. */
 .standard {
     --page-background: #fff;
     --text-color: #153a55;
     --muted-text-color: #486374;
-    --header-background: #fff;
     --announcement-background: #e5f3fd;
     --announcement-text-color: #174664;
     --brand-color: #2887bb;
     --gold-accent: #b48a36;
     --accent-text-color: #246d99;
     --button-background: #17618d;
-    --button-text-color: white;
     --border-color: #d8e6ee;
-    --service-background: #fff;
     --service-text-color: #173d57;
-    --service-border-color: #d8e6ee;
     --schedule-background: #eff8fe;
-    --card-background: #fff;
     --footer-background: #143d58;
-    --footer-text-color: #fff;
 }
 
-.christmas {
-    --christmas-hero-background: #07192f;
-    --page-background: #10291f;
-    --text-color: #fff8e9;
-    --muted-text-color: #dedbc9;
-    --header-background: #123525;
-    --announcement-background: #0b2118;
-    --announcement-text-color: #f5d48c;
-    --brand-color: #e8c376;
-    --gold-accent: #e5b957;
-    --accent-text-color: #f1cf80;
-    --button-background: linear-gradient(120deg, #971d2b, #c03745 48%, #851526);
-    --button-text-color: #fff;
-    --border-color: #caa65a48;
-    --service-background: #123b2b;
-    --service-text-color: #fff7e9;
-    --service-border-color: #e5b95755;
-    --schedule-background: #102544;
-    --card-background: #17372a;
-    --footer-background: #091e16;
-    --footer-text-color: #fff4da;
-}
-
-.christmas .hero {
-    background: var(--christmas-hero-background) url('nativity.webp') center/cover no-repeat;
-    min-height: 610px;
-    display: flex;
-    align-items: center;
-    padding: 85px 0;
-}
-
-/* The image stays visible on the right while the overlay protects text contrast. */
-.christmas .hero::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, #06162bea 0%, #071a30b9 29%, #071a3020 58%, transparent 78%), linear-gradient(0deg, #07152b70, transparent 30%);
-}
-
-.christmas .hero h1 {
-    color: #fff9ea;
-    font-size: clamp(3.2rem, 6vw, 6.1rem);
-    max-width: 640px;
-}
-
-.christmas .hero h1 em {
-    display: block;
-    font-style: normal;
-    color: #f5d483;
-}
-
-.christmas .hero p {
-    color: #fff9e9;
-    max-width: 43ch;
-}
-
-.christmas .hero .eyebrow {
-    color: #f4cf7b;
-}
-
-.christmas .hero .button,
-.christmas .site-nav .button {
-    border-color: #e6bc64;
-    box-shadow: inset 0 1px 0 #ffd6a455, 0 3px 12px #0003;
-    position: relative;
-    overflow: hidden;
-}
-
-.christmas .button:not(.button-secondary)::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background: radial-gradient(circle at 18% 17%, #fff9 0 1px, transparent 2px), radial-gradient(circle at 80% 34%, #fff8 0 1px, transparent 2px), radial-gradient(circle at 57% 77%, #fff7 0 1px, transparent 2px);
-    background-size: 55px 42px;
-    opacity: 0.65;
-}
-
-.christmas .hero .button-secondary {
-    color: #ffe6ad;
-}
-
-.christmas .seasonal-verse {
-    border-top: 2px solid #d4a94f;
-    border-bottom: 1px solid #d4a94f;
-    background: linear-gradient(115deg, #651522, #a62736 45%, #741725);
-    color: #fff2d2;
-    text-align: center;
-    padding: 17px 16px;
-    font-family: Georgia, serif;
-    font-size: clamp(1rem, 2vw, 1.35rem);
-    letter-spacing: 0.02em;
-}
-
-.christmas .seasonal-verse span {
-    display: block;
-    font: 0.71rem Arial, sans-serif;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    margin-top: 4px;
-    color: #ffdfa3;
-}
-
-.christmas .section-title h2,
-.christmas .about-layout h2,
-.christmas .visit-layout h2 {
-    color: #f9e2ad;
-}
-
-.christmas .activity {
-    background: #172f4d;
-}
-
-.christmas .content-section {
-    position: relative;
-}
-
-.christmas .about-image img {
-    border-color: #c59a50;
-}
-
-.christmas .site-footer .brand svg {
-    color: #edc76c;
-}
-
-.standard .site-footer .brand svg {
-    color: #e5bb6a;
+.site-footer .brand svg {
+    color: var(--footer-brand-color, #e5bb6a);
 }
 
 @media (max-width: 940px) {
@@ -698,7 +566,7 @@ p {
         gap: 30px;
     }
 
-    .service-bar .service-item {
+    .service-item {
         padding: 20px 13px;
     }
 
@@ -708,10 +576,6 @@ p {
 
     .activity-grid {
         grid-template-columns: repeat(2, 1fr);
-    }
-
-    .christmas .hero::before {
-        background: linear-gradient(90deg, #06162be8, #071a3080 60%, #071a3020);
     }
 }
 
@@ -754,10 +618,6 @@ p {
         gap: 30px;
     }
 
-    .hero-photo img {
-        height: 380px;
-    }
-
     .hero p {
         font-size: 1rem;
     }
@@ -770,15 +630,14 @@ p {
         grid-template-columns: 1fr;
     }
 
-    .service-bar .service-item,
-    .service-bar .service-item:first-child {
+    .service-item,
+    .service-item:first-child {
         padding: 15px 0;
-        border-right: 0;
-        border-bottom: 1px solid var(--service-border-color);
     }
 
-    .service-bar .service-item:last-child {
-        border: 0;
+    .service-item:not(:last-child) {
+        border-inline-end: 0;
+        border-block-end: 1px solid var(--service-border-color, var(--border-color));
     }
 
     .activity-grid {
@@ -798,22 +657,6 @@ p {
 
     .footer-bottom {
         flex-direction: column;
-    }
-
-    .christmas .hero {
-        min-height: 0;
-        padding: 320px 0 45px;
-        background-size: auto 330px;
-        background-position: 75% top;
-        background-color: var(--christmas-hero-background);
-    }
-
-    .christmas .hero::before {
-        background: linear-gradient(0deg, var(--christmas-hero-background) 0%, var(--christmas-hero-background) 39%, transparent 75%);
-    }
-
-    .christmas .hero h1 {
-        font-size: clamp(2.9rem, 10vw, 4.4rem);
     }
 
     .about-image img {

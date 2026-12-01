@@ -4,7 +4,8 @@ First-pass static redesign. No build tools, frameworks, scripts, forms or extern
 
 - `index.html`: standard light sky blue, white and gold design.
 - `christmas/index.html`: December design in forest green, royal blue, metallic red and gold.
-- `assets/site.css`: shared styles and edition palettes.
+- `assets/site.css`: shared styles and the standard palette.
+- `assets/christmas.css`: seasonal palette and illustration effects.
 - `assets/nativity.webp`: original AI-generated Nativity artwork, not a historical photograph.
 
 ## Preview
@@ -17,7 +18,7 @@ Alternate-edition links in the footer are for review. For production, engineerin
 
 - Keep both editions plain HTML and CSS. No build step or JavaScript is needed for navigation or content.
 - Use readable markup with four-space indentation and one CSS declaration per line. Keep selectors and custom properties named for their purpose.
-- Put shared presentation in the stylesheet and keep edition-specific colors in the palette blocks. When changing navigation or the service schedule, update both pages together.
+- Put shared presentation in the stylesheet and keep seasonal effects in the Christmas stylesheet. When changing navigation or the service schedule, update both pages together.
 - Use comments for non-obvious decisions or constraints rather than restating the markup.
 
 ## Source and review
