@@ -1,28 +1,19 @@
-# Central Church — two homepage concepts
+# Central Church static site
 
-First-pass static redesign. No build tools, frameworks, scripts, forms or external fonts.
-
-- `index.html`: standard light sky blue, white and gold design.
-- `christmas/index.html`: December design in forest green, royal blue, metallic red and gold.
-- `assets/site.css`: shared styles and the standard palette.
-- `assets/christmas.css`: seasonal palette and illustration effects.
-- `assets/nativity.webp`: original AI-generated Nativity artwork, not a historical photograph.
+This review build is plain HTML, CSS and JavaScript. It has no build step. The homepage, Visit, About, Ministries, Events, Watch and Contact are local pages; Christmas remains a separate seasonal preview. Giving, directions and the church's YouTube streams use their respective external services.
 
 ## Preview
 
-Open either HTML file directly, or run `python3 -m http.server --bind 127.0.0.1 8080` from the repository root and visit http://127.0.0.1:8080/ or http://127.0.0.1:8080/christmas/.
+Run `python3 -m http.server --bind 127.0.0.1 8080` from the repository root and open [the homepage](http://127.0.0.1:8080/). The [Christmas preview](http://127.0.0.1:8080/christmas/) is linked in the footer; there is no automatic seasonal switch.
 
-Alternate-edition links in the footer are for review. For production, engineering can select the appropriate index manually or configure a December-only server-side route in America/New_York. No automatic switching is implemented.
+The homepage handwriting enhancement plays once per page load. Without JavaScript or with reduced motion, the completed lettering is visible. Navigation and essential visitor information do not depend on JavaScript.
+
+## Artwork and publication
+
+The desktop exterior (`assets/church-exterior-front-afternoon.webp`) is an AI-assisted concept based on reference images, not a documentary photograph. Review it with church leadership before using it on the live site. The narrow-screen hero references the church's [genuine exterior photo](https://centralchurchderry.org/wp-content/uploads/2026/07/Group-293-2.png) at its original aspect ratio. External church photographs are not bundled; confirm display permissions and credit before deployment. The locally packaged Nativity illustration is also AI-generated. The cross and steeple symbol is provisional.
+
+Confirm copy, service times, seasonal events and the imagery with church leadership before replacing the live site. Leave the preview's noindex directives in place until publication is approved.
 
 ## Editing conventions
 
-- Keep both editions plain HTML and CSS. No build step or JavaScript is needed for navigation or content.
-- Use readable markup with four-space indentation and one CSS declaration per line. Keep selectors and custom properties named for their purpose.
-- Put shared presentation in the stylesheet and keep seasonal effects in the Christmas stylesheet. When changing navigation or the service schedule, update both pages together.
-- Use comments for non-obvious decisions or constraints rather than restating the markup.
-
-## Source and review
-
-Church details and schedule are based on https://centralchurchderry.org/ and https://centralchurchderry.org/contact/. The church building photograph is from https://centralchurchderry.org/our-history/ (caption Central Congregational Church – 2026): https://centralchurchderry.org/wp-content/uploads/2026/07/image-77.png. The sanctuary image is from https://centralchurchderry.org/about-us/: https://centralchurchderry.org/wp-content/uploads/2026/08/Group-310-1.png. Both previews currently load the photographs from the live site. Confirm display and download into local assets before deployment; retain owner permission. The Nativity image is packaged locally. The cross/steeple symbol is a provisional graphic, not an official logo.
-
-Review church copy, regular service schedules and seasonal events with church leadership. No Christmas Eve or Christmas Day service time has been assumed. Existing events, beliefs, history, galleries, ministries, giving and sermons are linked rather than duplicated. Verify all links and test responsive layout in real browsers before deployment. Remove noindex only after approval. These are replacement homepage concepts, not a migration of the existing WordPress site.
+Use four-space HTML indentation, one CSS declaration per line, and names that describe purpose. Keep shared styles in `assets/site.css` and page-specific and seasonal styles in their respective files. Keep the shared navigation and service information consistent across pages. Comment on non-obvious constraints rather than restating the code.
