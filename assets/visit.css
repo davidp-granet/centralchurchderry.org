@@ -1,0 +1,41 @@
+.visit-hero {
+    padding-block: clamp(2.75rem, 7vw, 5.5rem);
+    background: var(--announcement-background);
+    border-block-end: 1px solid var(--border-color);
+}
+
+.visit-hero .address-card h2 {
+    margin-block-end: 0.75rem;
+    font-size: 1.5rem;
+}
+
+.visit-hero .address-card address {
+    margin-block-start: 0.25rem;
+}
+
+.visit-information {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.visit-information h2 {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.visit-information p {
+    margin-block: 0.75rem;
+    color: var(--muted-text-color);
+}
+
+.visit-contact-list {
+    margin: 0;
+    padding-inline-start: 1.25rem;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 650px) {
+    .visit-information {
+        grid-template-columns: 1fr;
+    }
+}
